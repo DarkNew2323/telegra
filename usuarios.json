@@ -1,0 +1,178 @@
+{
+  "7937084126": {
+    "creditos": 560,
+    "compras": [
+      {
+        "fecha": "2026-02-05T23:08:09.400525",
+        "paquete": "oferta_bienvenida",
+        "monto": 0,
+        "creditos_obtenidos": 5,
+        "tipo": "oferta"
+      }
+    ],
+    "uso_servicios": {},
+    "registro": "2026-02-05T23:07:19.158966",
+    "nombre": "🥷🏻🏦",
+    "username": "lentejascc",
+    "creditos_promo": 0,
+    "procesamientos": [
+      {
+        "id": "PROC-20260207162445-9914",
+        "fecha": "2026-02-07T16:24:45.921020",
+        "servicio": "restauracion",
+        "creditos_usados": 40,
+        "archivo": {
+          "tipo": "foto",
+          "tamano": 48546,
+          "fecha": "2026-02-07T16:24:41.830200"
+        },
+        "estado": "completado"
+      }
+    ]
+  },
+  "7117062890": {
+    "creditos": 0,
+    "creditos_promo": 0,
+    "promo_valida_hasta": null,
+    "compras": [],
+    "procesamientos": [],
+    "registro": "2026-02-06T19:45:20.407381",
+    "nombre": "😶‍🌫️",
+    "username": "deepspek",
+    "total_gastado": 0.0,
+    "ultima_compra": null,
+    "referidos": 0,
+    "comisiones": 0.0
+  },
+  "1548785280": {
+    "creditos": 0,
+    "creditos_promo": 0,
+    "promo_valida_hasta": null,
+    "compras": [],
+    "procesamientos": [],
+    "registro": "2026-02-07T15:28:50.708460",
+    "nombre": "GhostMainder",
+    "username": "hipman78",
+    "total_gastado": 0.0,
+    "ultima_compra": null,
+    "referidos": 0,
+    "comisiones": 0.0
+  },
+  "6889645725": {
+    "creditos": 0,
+    "creditos_promo": 0,
+    "promo_valida_hasta": null,
+    "compras": [],
+    "procesamientos": [],
+    "registro": "2026-02-07T15:52:24.330502",
+    "nombre": "Ruben",
+    "username": "Jejejeaaaaaaaa",
+    "total_gastado": 0.0,
+    "ultima_compra": null,
+    "referidos": 0,
+    "comisiones": 0.0
+  },
+  "5858774994": {
+    "creditos": 395,
+    "creditos_promo": 0,
+    "promo_valida_hasta": null,
+    "compras": [],
+    "procesamientos": [
+      {
+        "id": "PROC-20260207162732-9822",
+        "fecha": "2026-02-07T16:27:32.682095",
+        "servicio": "restauracion",
+        "creditos_usados": 40,
+        "archivo": {
+          "tipo": "foto",
+          "tamano": 158086,
+          "fecha": "2026-02-07T16:27:28.474034"
+        },
+        "estado": "completado"
+      },
+      {
+        "id": "PROC-20260207162905-5616",
+        "fecha": "2026-02-07T16:29:05.472990",
+        "servicio": "estilo_artistico",
+        "creditos_usados": 50,
+        "archivo": {
+          "tipo": "foto",
+          "tamano": 158086,
+          "fecha": "2026-02-07T16:29:00.407209"
+        },
+        "estado": "completado"
+      },
+      {
+        "id": "PROC-20260207163202-2085",
+        "fecha": "2026-02-07T16:32:02.330889",
+        "servicio": "retrato_perfecto",
+        "creditos_usados": 35,
+        "archivo": {
+          "tipo": "foto",
+          "tamano": 158086,
+          "fecha": "2026-02-07T16:31:58.239616"
+        },
+        "estado": "completado"
+      },
+      {
+        "id": "PROC-20260207164034-7089",
+        "fecha": "2026-02-07T16:40:34.888682",
+        "servicio": "restauracion",
+        "creditos_usados": 40,
+        "archivo": {
+          "tipo": "foto",
+          "tamano": 158086,
+          "fecha": "2026-02-07T16:40:30.693154"
+        },
+        "estado": "completado"
+      },
+      {
+        "id": "PROC-20260207170842-9532",
+        "fecha": "2026-02-07T17:08:42.931462",
+        "servicio": "restauracion",
+        "creditos_usados": 40,
+        "archivo": {
+          "tipo": "foto",
+          "tamano": 158086,
+          "fecha": "2026-02-07T17:08:38.740771"
+        },
+        "estado": "completado"
+      }
+    ],
+    "registro": "2026-02-07T15:52:42.343970",
+    "nombre": "Macpatto",
+    "username": "Mcpatto",
+    "total_gastado": 0.0,
+    "ultima_compra": null,
+    "referidos": 0,
+    "comisiones": 0.0
+  },
+  "8479971981": {
+    "creditos": 0,
+    "creditos_promo": 0,
+    "promo_valida_hasta": null,
+    "compras": [],
+    "procesamientos": [],
+    "registro": "2026-02-07T16:50:28.772899",
+    "nombre": "Prex",
+    "username": "",
+    "total_gastado": 0.0,
+    "ultima_compra": null,
+    "referidos": 0,
+    "comisiones": 0.0
+  },
+  "1282635965": {
+    "creditos": 0,
+    "creditos_promo": 0,
+    "promo_valida_hasta": null,
+    "compras": [],
+    "procesamientos": [],
+    "registro": "2026-02-11T19:09:51.620097",
+    "nombre": "C",
+    "username": "xd_124",
+    "total_gastado": 0.0,
+    "ultima_compra": null,
+    "referidos": 0,
+    "comisiones": 0.0
+  }
+}
